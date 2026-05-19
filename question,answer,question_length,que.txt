@@ -1,0 +1,124 @@
+question,answer,question_length,question_type,topic_category,answer_length,readability_score
+What is Python?,"Python is a high-level programming language.",3,What,Python,7,70
+What is AI?,"AI stands for Artificial Intelligence.",3,What,AI,5,75
+What is Machine Learning?,"Machine Learning is a subset of AI that learns from data.",4,What,Machine Learning,11,68
+What is an Operating System?,"An OS manages computer hardware and software.",5,What,OS,7,72
+What is DBMS?,"DBMS stands for Database Management System.",3,What,DBMS,7,70
+What is a variable in Python?,"A variable stores data values in Python.",6,What,Python,8,70
+How to declare a variable in Python?,"x = 10",7,How,Python,3,90
+How to take input in Python?,"Use input() function.",6,How,Python,4,85
+How to print output in Python?,"Use print() function.",6,How,Python,4,85
+What is a list in Python?,"A list is a collection of items in square brackets [].",7,What,Python,11,70
+How to create a list in Python?,"my_list = [1, 2, 3]",8,How,Python,6,88
+What is a loop in Python?,"A loop repeats a block of code.",6,What,Python,7,75
+How to write a for loop in Python?,"for i in range(5): print(i)",9,How,Python,6,88
+How to write a while loop in Python?,"while condition: statement",8,How,Python,4,88
+What is a function in Python?,"A function is a reusable block of code.",6,What,Python,9,72
+How to define a function in Python?,"def my_function(): return value",8,How,Python,5,88
+What is an if statement in Python?,"It is used for decision making.",7,What,Python,7,72
+How to write if condition in Python?,"if x > 0: print('positive')",8,How,Python,5,88
+What is SQL?,"SQL is used to manage and query databases.",3,What,SQL,8,72
+What is a table in SQL?,"A table stores data in rows and columns.",6,What,SQL,9,72
+How to select all data from a table?,"SELECT * FROM table_name;",9,How,SQL,5,88
+How to select specific columns in SQL?,"SELECT column1, column2 FROM table_name;",8,How,SQL,7,88
+How to insert data into a table?,"INSERT INTO table_name VALUES (value1, value2);",9,How,SQL,8,88
+How to update data in SQL?,"UPDATE table_name SET column=value WHERE condition;",8,How,SQL,9,88
+How to delete data in SQL?,"DELETE FROM table_name WHERE condition;",8,How,SQL,6,88
+What is WHERE clause?,"It is used to filter records.",5,What,SQL,7,72
+How to use WHERE in SQL?,"SELECT * FROM table_name WHERE column=value;",8,How,SQL,8,88
+What is ORDER BY in SQL?,"It sorts the result.",6,What,SQL,5,72
+How to sort data in SQL?,"SELECT * FROM table_name ORDER BY column ASC;",8,How,SQL,9,88
+What is primary key?,"It uniquely identifies each record.",5,What,SQL,7,72
+What is join in SQL?,"It combines data from multiple tables.",5,What,SQL,8,72
+What is Python used for?,"Python is used for web development, data science, AI, and automation.",8,What,Python,12,70
+Which tool is best for Python?,"PyCharm and VS Code are the most popular tools for Python development.",9,What,Python,13,68
+Which IDE is beginner friendly for Python?,"PyCharm Community Edition is beginner friendly for Python.",7,What,Python,9,70
+How to install Python?,"Download Python from python.org and run the installer. Check Add to PATH during installation.",8,How,Python,16,72
+What is a dictionary in Python?,"A dictionary stores data as key-value pairs using curly braces {}.",8,What,Python,13,70
+How to create a dictionary in Python?,"my_dict = {'name': 'Ali', 'age': 20}",9,How,Python,8,88
+What is a tuple in Python?,"A tuple is like a list but it cannot be changed once created.",9,What,Python,14,70
+What is a class in Python?,"A class is a blueprint for creating objects in Python.",8,What,Python,10,70
+How to create a class in Python?,"class MyClass: def __init__(self): pass",8,How,Python,7,88
+What is inheritance in Python?,"Inheritance allows a class to use methods and properties of another class.",7,What,Python,13,68
+How to handle exceptions in Python?,"Use try and except block to handle errors.",9,How,Python,9,85
+What is pip in Python?,"pip is the package installer for Python used to install libraries.",9,What,Python,12,72
+How to install a library in Python?,"Use pip install library_name in the terminal.",8,How,Python,8,88
+How to import a module in Python?,"Use import module_name at the top of your file.",9,How,Python,10,85
+What is Flask?,"Flask is a lightweight web framework for Python.",5,What,Flask,9,75
+How to install Flask?,"Run pip install flask in your terminal.",7,How,Flask,7,88
+How to create a Flask app?,"Create app.py and write: from flask import Flask then app = Flask(__name__) then app.run()",9,How,Flask,16,80
+What is a route in Flask?,"A route is a URL path that maps to a Python function using @app.route decorator.",8,What,Flask,15,70
+How to run a Flask server?,"Run python app.py in terminal. Server starts at http://127.0.0.1:5000",8,How,Flask,12,82
+How to return JSON in Flask?,"Use jsonify() function from flask to return JSON responses.",9,How,Flask,11,82
+What is GET request in Flask?,"A GET request retrieves data from the server.",7,What,Flask,9,72
+What is POST request in Flask?,"A POST request sends data to the server.",7,What,Flask,9,72
+How to handle POST request in Flask?,"Use methods=['POST'] in @app.route and request.get_json() to read data.",9,How,Flask,12,80
+What is FastAPI?,"FastAPI is a modern fast web framework for building APIs with Python.",7,What,FastAPI,12,72
+How to install FastAPI?,"Run pip install fastapi uvicorn in your terminal.",7,How,FastAPI,8,88
+How to run a FastAPI app?,"Run uvicorn main:app --reload in terminal.",7,How,FastAPI,7,88
+What is the difference between Flask and FastAPI?,"Flask is simpler and older while FastAPI is faster and supports async programming.",9,What,FastAPI,14,68
+Which is better Flask or FastAPI for beginners?,"Flask is better for beginners because it is simpler to learn.",9,What,FastAPI,11,70
+What is Postman?,"Postman is a tool used to test APIs by sending HTTP requests.",8,What,Postman,13,75
+How to send a GET request in Postman?,"Open Postman, select GET, enter URL, and click Send.",9,How,Postman,10,85
+How to send a POST request in Postman?,"Select POST in Postman, go to Body, select raw and JSON, write your JSON, then click Send.",11,How,Postman,17,80
+How to set JSON body in Postman?,"Click Body tab, select raw, choose JSON from dropdown, then type your JSON data.",10,How,Postman,14,82
+What is a REST API?,"A REST API is a way for applications to communicate over HTTP using requests and responses.",9,What,Postman,16,68
+How to test a Flask API in Postman?,"Run your Flask app, copy the URL from terminal, paste it in Postman and send request.",11,How,Postman,16,75
+What is C++?,"C++ is a powerful general-purpose programming language.",5,What,CPP,9,72
+What is C++ used for?,"C++ is used for game development, system programming, and competitive programming.",7,What,CPP,12,68
+Which tool is best for C++?,"Visual Studio and VS Code are the best tools for C++ development.",9,What,CPP,13,70
+Which IDE is beginner friendly for C++?,"Code::Blocks and Dev-C++ are beginner friendly IDEs for C++.",8,What,CPP,10,70
+How to install C++ compiler?,"Download MinGW for Windows, install it, and add bin folder path to system environment variables.",9,How,CPP,15,68
+How to write hello world in C++?,"#include<iostream> using namespace std; int main(){ cout<<'Hello World'; return 0; }",10,How,CPP,14,72
+What is cout in C++?,"cout is used to print output in C++.",6,What,CPP,9,75
+What is cin in C++?,"cin is used to take input from the user in C++.",8,What,CPP,11,75
+How to take input in C++?,"Use cin >> variable; to take input in C++.",8,How,CPP,9,88
+How to declare a variable in C++?,"int x = 10; is how you declare an integer variable in C++.",9,How,CPP,12,85
+What is a loop in C++?,"A loop repeats a block of code until a condition is false.",8,What,CPP,12,72
+How to write a for loop in C++?,"for(int i=0; i<5; i++){ cout<<i; }",9,How,CPP,8,88
+What is a function in C++?,"A function is a reusable block of code defined with a return type.",9,What,CPP,13,72
+How to define a function in C++?,"int myFunction(){ return 5; }",8,How,CPP,6,88
+What is a pointer in C++?,"A pointer stores the memory address of another variable.",7,What,CPP,10,68
+What is Java?,"Java is a high-level object-oriented programming language.",6,What,Java,10,72
+What is Java used for?,"Java is used for web apps, Android development, and enterprise software.",8,What,Java,12,68
+Which tool is best for Java?,"IntelliJ IDEA and Eclipse are the best tools for Java development.",9,What,Java,12,70
+Which IDE is beginner friendly for Java?,"Eclipse is beginner friendly for Java and is free to use.",9,What,Java,11,70
+How to install Java?,"Download JDK from oracle.com, install it, and set JAVA_HOME in environment variables.",8,How,Java,13,68
+How to write hello world in Java?,"public class Main{ public static void main(String[] args){ System.out.println('Hello'); } }",10,How,Java,13,65
+What is a class in Java?,"A class is a blueprint for creating objects in Java.",8,What,Java,10,72
+What is an object in Java?,"An object is an instance of a class.",7,What,Java,8,75
+How to take input in Java?,"Use Scanner class: Scanner sc = new Scanner(System.in); String s = sc.nextLine();",9,How,Java,13,72
+What is inheritance in Java?,"Inheritance lets a child class extend a parent class using the extends keyword.",8,What,Java,13,68
+What is Assembly language?,"Assembly language is a low-level programming language that uses mnemonics to represent machine instructions.",8,What,Assembly,16,60
+What is x86 Assembly?,"x86 Assembly is the assembly language for Intel and AMD processors.",8,What,Assembly,12,65
+What is a register in Assembly?,"A register is a small fast storage location inside the CPU used in assembly programming.",9,What,Assembly,15,62
+What is MOV instruction in Assembly?,"MOV copies data from source to destination. Example: MOV AX, 5",8,What,Assembly,11,65
+What is AX register in x86?,"AX is a 16-bit general purpose register in x86 assembly used for arithmetic operations.",9,What,Assembly,15,62
+How to print in x86 Assembly?,"Use INT 21H with AH=09H and DX pointing to a string to print in DOS Assembly.",11,How,Assembly,16,60
+What is INT 21H in Assembly?,"INT 21H is a DOS interrupt used to perform input and output operations in Assembly.",10,What,Assembly,15,60
+What is a segment in Assembly?,"A segment divides memory into sections like code segment, data segment, and stack segment.",9,What,Assembly,14,60
+What is NASM?,"NASM stands for Netwide Assembler and is used to write x86 assembly programs.",8,What,Assembly,13,65
+How to install NASM?,"Download NASM from nasm.us, install it, and add its folder to system PATH variable.",9,How,Assembly,14,68
+What is VS Code?,"VS Code is a free lightweight code editor made by Microsoft for all programming languages.",9,What,VSCode,15,72
+How to install VS Code?,"Download VS Code from code.visualstudio.com and run the installer.",7,How,VSCode,10,80
+How to install Python extension in VS Code?,"Open VS Code, go to Extensions tab, search Python, and click Install on the Microsoft Python extension.",11,How,VSCode,16,75
+How to run Python code in VS Code?,"Install Python extension, open your .py file, and press Ctrl+F5 to run without debugging.",10,How,VSCode,15,75
+How to install C++ extension in VS Code?,"Search for C/C++ extension by Microsoft in VS Code Extensions and install it.",10,How,VSCode,13,78
+How to use terminal in VS Code?,"Press Ctrl+` or go to Terminal menu and click New Terminal to open terminal in VS Code.",11,How,VSCode,16,78
+What is PyCharm?,"PyCharm is a professional IDE made by JetBrains specifically for Python development.",7,What,VSCode,13,72
+How to install PyCharm?,"Download PyCharm Community from jetbrains.com and run the installer.",6,How,VSCode,9,80
+How to create a new project in PyCharm?,"Open PyCharm, click New Project, choose location and interpreter, then click Create.",8,How,VSCode,12,75
+Which is better VS Code or PyCharm for Python?,"PyCharm has better Python features built in but VS Code is lighter and supports more languages.",11,What,VSCode,17,68
+How to connect MySQL to Python?,"Install mysql-connector-python using pip then use mysql.connector.connect() with host, user, password and database.",8,How,SQL,15,65
+How to install MySQL connector for Python?,"Run pip install mysql-connector-python in your terminal.",7,How,SQL,8,85
+How to connect SQL database in PyCharm?,"Go to View menu, click Tool Windows, select Database, click plus icon and choose your database type.",11,How,SQL,16,68
+How to add database plugin in PyCharm?,"Go to File then Settings then Plugins, search for Database Tools and install it.",10,How,SQL,13,72
+How to connect MySQL Workbench to Python?,"Install mysql-connector-python, then use mysql.connector.connect(host, user, password, database) in your code.",8,How,SQL,13,62
+How to create a database in SQL?,"Use CREATE DATABASE database_name; to create a new database.",7,How,SQL,9,85
+How to create a table in SQL?,"CREATE TABLE table_name (id INT PRIMARY KEY, name VARCHAR(50));",9,How,SQL,11,82
+What is VARCHAR in SQL?,"VARCHAR is a data type for storing variable length text in SQL.",8,What,SQL,13,72
+What is GROUP BY in SQL?,"GROUP BY groups rows with the same values in a column.",7,What,SQL,11,72
+How to count rows in SQL?,"Use SELECT COUNT(*) FROM table_name; to count all rows.",8,How,SQL,10,85
+What is a foreign key in SQL?,"A foreign key links two tables together by referencing the primary key of another table.",9,What,SQL,16,68
+How to use JOIN in SQL?,"SELECT * FROM table1 INNER JOIN table2 ON table1.id = table2.id;",9,How,SQL,13,80
+What is normalization in SQL?,"Normalization organizes a database to reduce data redundancy and improve data integrity.",7,What,SQL,13,65
